@@ -57,7 +57,7 @@ flowchart TB
 
 ## Building the team
 
-Every volunteer was unpaid, so recruiting, training, and keeping people mattered as much as anything that happened on a Saturday.
+Every volunteer, me included, was unpaid. That was what we had at the time, not what I'd choose today: looking back, I'd [apply for grants to pay the people doing the work](https://github.com/armcclary/lending-library-tracker#the-biggest-thing-id-change-funding). With an all-volunteer team, recruiting, training, and keeping people mattered as much as anything that happened on a Saturday.
 
 **Training.** New volunteers went through a [three-month training program](volunteer-training.md) that I built. Month one covered inclusion, meeting etiquette, safety basics, and ring slings. Month two covered the hard conversations (forward-facing out, narrow-based carriers, DIY, and recalled or counterfeit carriers), plus soft structured carriers and meh dais. Month three was practice: real meeting scenarios, then wraps. Sign-in was part of month one, so new volunteers could help right away.
 
