@@ -116,6 +116,7 @@ These findings come from the sample data in this repo:
 ## Related
 
 - [Lending Library Tracker](https://github.com/armcclary/lending-library-tracker): the checkout system and analysis for the carrier lending library.
+- International Babywearing Week (coming soon): how our biggest event of the year ran, with its own section and diagram.
 
 ## Files
 
