@@ -29,8 +29,8 @@ flowchart TB
   classDef day fill:#E2EFDA,stroke:#375623,color:#375623
   class V,S,H,L pre
   class A,D,W,F,M,P day
-  style before fill:#F3F8FC,stroke:#1F3864
-  style during fill:#F4F9F1,stroke:#375623
+  style before fill:#F3F8FC,stroke:#1F3864,color:#1F3864
+  style during fill:#F4F9F1,stroke:#375623,color:#375623
 ```
 
 **Sign-in.** Every adult signed in at the door. Signing meant agreeing to our liability waiver, and each person signed and dated it. If two adults came together, both signed, not one person signing for the family. Guests gave a phone and email. Members could just write "member," since we already had their information.
@@ -96,9 +96,9 @@ flowchart TB
   class A,B,C,D,E pre
   class F,G,H day
   class I,J,K pay
-  style lead fill:#F3F8FC,stroke:#1F3864
-  style week fill:#F4F9F1,stroke:#375623
-  style funds fill:#FFFBF0,stroke:#7F6000
+  style lead fill:#F3F8FC,stroke:#1F3864,color:#1F3864
+  style week fill:#F4F9F1,stroke:#375623,color:#375623
+  style funds fill:#FFFBF0,stroke:#7F6000,color:#7F6000
 ```
 
 **Prizes were donated.** I started one to two months ahead, using a standard letter we could send to any business. In return for a donation, we promoted the business on our Facebook page, so donors were really sponsors. Many prizes came by mail, and I drove around to pick up a lot of the rest.
@@ -109,7 +109,7 @@ flowchart TB
 
 **It took more people.** The regular meetup still ran, so the raffle needed its own help. This is when I asked volunteers' partners to pitch in too.
 
-**The money had a job.** It bought new carriers for the lending library and paid rent on our spaces. We used free spaces when we could, but a monthly meetup plus a monthly workshop meant two spaces to cover. Once we'd grown, it also paid for volunteer gift bags.
+**The money had a job.** It bought new carriers for the [lending library](https://github.com/armcclary/lending-library-tracker) and paid rent on our spaces. We used free spaces when we could, but a monthly meetup plus a monthly workshop meant two spaces to cover. Once we'd grown, it also paid for volunteer gift bags.
 
 **What I'd do differently:**
 
@@ -161,6 +161,7 @@ These findings come from the sample data in this repo:
 ## Related
 
 - [Lending Library Tracker](https://github.com/armcclary/lending-library-tracker): the checkout system and analysis for the carrier lending library.
+- [Matching Dashboard](https://github.com/armcclary/matching-dashboard-2021): a different kind of project, a team performance dashboard I first built in Excel in 2021.
 
 ## Files
 
