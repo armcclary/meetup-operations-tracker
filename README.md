@@ -162,6 +162,7 @@ These findings come from the sample data in this repo:
 
 - [Lending Library Tracker](https://github.com/armcclary/lending-library-tracker): the checkout system and analysis for the carrier lending library.
 - [Matching Dashboard](https://github.com/armcclary/matching-dashboard-2021): a different kind of project, a team performance dashboard I first built in Excel in 2021.
+- [Marketing Dashboard](https://github.com/armcclary/marketing-dashboard-2021): connecting web, email, and booking data with fuzzy matching, recreated with sample data.
 
 ## Files
 
