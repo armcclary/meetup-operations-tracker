@@ -67,9 +67,54 @@ Every volunteer, me included, was unpaid. That was what we had at the time, not 
 
 **Keeping the team together.** I ran relationship-building and team-building events for our volunteers, and the volunteers-only Facebook group kept everyone connected between meetups.
 
-## Coming soon: International Babywearing Week
+## Our biggest event: International Babywearing Week
 
-Every October, International Babywearing Week was its own big event, with a fundraiser, a raffle, and a much bigger crowd. It ran differently from a monthly meetup, so it'll get its own section and diagram here soon.
+Every October, we ran a full week of events for International Babywearing Week. The center of it was a raffle fundraiser held alongside our regular meetup. It drew about double the crowd of a normal meetup, and it helped pay for the rest of the year. Other events and fundraisers filled out the week, including low-cost family photos.
+
+> **About the numbers:** The sample data shows an average of about 47 adults per meetup and 70 in October. The real event was bigger than that, at about double a normal meetup.
+
+```mermaid
+flowchart TB
+  subgraph lead["1 to 2 months before"]
+    direction LR
+    A[Donation requests sent<br/>from one template] --> B[Donors become sponsors<br/>thanked on Facebook] --> C[Prizes grouped<br/>into raffle packages]
+    D[Bigger space found] --> E[Extra help recruited<br/>volunteers and partners]
+  end
+  subgraph week["The week"]
+    direction LR
+    F[Raffle fundraiser<br/>and regular meetup] ~~~ G[Low-cost<br/>family photos] ~~~ H[Other events<br/>and fundraisers]
+  end
+  subgraph funds["What it paid for"]
+    direction LR
+    I[New lending<br/>library carriers] ~~~ J[Space rental for meetups<br/>and workshops] ~~~ K[Volunteer gift bags<br/>in later years]
+  end
+  lead -->|Tickets sold on Facebook,<br/>at earlier meetups, and at the door| week
+  week --> funds
+  classDef pre fill:#DDEBF7,stroke:#1F3864,color:#1F3864
+  classDef day fill:#E2EFDA,stroke:#375623,color:#375623
+  classDef pay fill:#FFF2CC,stroke:#7F6000,color:#7F6000
+  class A,B,C,D,E pre
+  class F,G,H day
+  class I,J,K pay
+  style lead fill:#F3F8FC,stroke:#1F3864
+  style week fill:#F4F9F1,stroke:#375623
+  style funds fill:#FFFBF0,stroke:#7F6000
+```
+
+**Prizes were donated.** I started one to two months ahead, using a standard letter we could send to any business. In return for a donation, we promoted the business on our Facebook page, so donors were really sponsors. Many prizes came by mail, and I drove around to pick up a lot of the rest.
+
+**Tickets went on sale early.** We sold them through Facebook, at the couple of meetups before the event, and at the door.
+
+**Space came first.** For years we met in a very small space, and this was the one time each year I went looking for a bigger one. Later, our regular space was large enough to hold it.
+
+**It took more people.** The regular meetup still ran, so the raffle needed its own help. This is when I asked volunteers' partners to pitch in too.
+
+**The money had a job.** It bought new carriers for the lending library and paid rent on our spaces. We used free spaces when we could, but a monthly meetup plus a monthly workshop meant two spaces to cover. Once we'd grown, it also paid for volunteer gift bags.
+
+**What I'd do differently:**
+
+- **Share the decisions.** I put together a lot of the raffle packages myself, because everyone was volunteering and I wanted to keep it easy for them. Looking back, I wonder if some of them wanted more of a say. Today I'd ask.
+- **Thank volunteers sooner.** I'd have started the gift bags earlier, not waited until we'd grown.
 
 ## What's in this repo
 
@@ -116,7 +161,6 @@ These findings come from the sample data in this repo:
 ## Related
 
 - [Lending Library Tracker](https://github.com/armcclary/lending-library-tracker): the checkout system and analysis for the carrier lending library.
-- International Babywearing Week (coming soon): how our biggest event of the year ran, with its own section and diagram.
 
 ## Files
 
